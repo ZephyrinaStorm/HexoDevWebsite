@@ -1,0 +1,1 @@
+const s=document.querySelector('#search');if(s)s.addEventListener('input',()=>{let count=0;document.querySelectorAll('[data-project]').forEach(c=>{c.hidden=!c.textContent.toLowerCase().includes(s.value.toLowerCase());if(!c.hidden)count++});document.querySelector('#empty').hidden=count!==0});
